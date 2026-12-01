@@ -95,8 +95,6 @@ A inclinação da reta foi de aproximadamente 1,63 ponto: em média, cada hora a
 <img width="963" height="618" alt="image" src="https://github.com/user-attachments/assets/adf41f9e-df6e-4a5a-883a-d76b50755513" />
 
 
-<img width="972" height="621" alt="image" src="https://github.com/user-attachments/assets/bd2cfc4f-1b7f-4943-9c0f-a32fb57e586b" />
-
 ## Perguntas para análise:
 
 Qual tendência pode ser observada entre as horas de estudo e a pontuação?
