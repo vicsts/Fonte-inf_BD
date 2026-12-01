@@ -35,6 +35,27 @@ Pergunta 4: Qual foi a quantidade total de certificados expedidos?
 
 Pergunta 5: Qual município apresentou a menor quantidade de certificados expedidos?
 <img width="475" height="328" alt="image" src="https://github.com/user-attachments/assets/727c3c69-445e-477a-bc4e-9a6fb6c451a1" />
+##Análise de vendas de sorvete
+
+A análise observa a relação entre a temperatura e a receita das vendas de sorvete. No gráfico, cada ponto representa um registro: a temperatura aparece no eixo horizontal e a receita, no eixo vertical. A linha de tendência indica uma relação positiva: em geral, temperaturas mais altas estão associadas a receitas maiores.
+
+Isso sugere que o calor pode estar relacionado ao aumento das vendas, mas não prova que seja a única causa. Promoções, localização e quantidade de clientes também podem influenciar os resultados. A moeda usada para registrar a receita deve ser confirmada na fonte dos dados.
+
+Perguntas para análise:
+
+Como a receita varia conforme a temperatura?
+Existe uma tendência clara ou há grande dispersão entre os registros?
+Há pontos que destoam do padrão observado?
+Outros fatores, como promoções e localização, podem explicar parte das variações?
+Que dados adicionais ajudariam a confirmar ou rejeitar essa hipótese?
+
+<img width="1051" height="657" alt="image" src="https://github.com/user-attachments/assets/e1ffe04e-7b7f-4bd5-929b-1e246426b034" />
+
+<img width="335" height="305" alt="image" src="https://github.com/user-attachments/assets/b04f3e48-853d-44cb-b091-7a5e40f89a23" />
+
+<img width="1041" height="612" alt="image" src="https://github.com/user-attachments/assets/498a5bf9-84ad-4a02-81c5-95924965a8df" />
+
+<img width="812" height="830" alt="image" src="https://github.com/user-attachments/assets/f7b6109f-0eac-48a8-b20a-58e3216439fe" />
 
 ## Gráfico Dispersão Resultante- prova
 <img width="1192" height="661" alt="image" src="https://github.com/user-attachments/assets/bee0087c-2212-4e3e-bca1-ac00b9b1594f" />
