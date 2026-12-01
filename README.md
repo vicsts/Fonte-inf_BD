@@ -121,6 +121,17 @@ O projeto reúne mapas e imagens relacionadas à localização das bandeiras e a
 
 <img width="1037" height="572" alt="image" src="https://github.com/user-attachments/assets/3d628f5a-dfc0-475e-8fb6-ef9b73fe0d4f" />
 
+## Perguntas para análise:
+
+Como os símbolos e elementos visuais podem ajudar na identificação de uma região?
+
+Que relação existe entre a bandeira e os elementos apresentados no mapa?
+
+Como outras representações cartográficas poderiam complementar essa informação?
+
+Que características do Distrito Federal podem ser destacadas a partir desses recursos?
+
+
 ## Gráfico Dispersão Resultante- prova
 
 <img width="1192" height="661" alt="image" src="https://github.com/user-attachments/assets/bee0087c-2212-4e3e-bca1-ac00b9b1594f" />
