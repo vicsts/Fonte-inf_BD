@@ -45,9 +45,13 @@ Isso sugere que o calor pode estar relacionado ao aumento das vendas, mas não p
 Perguntas para análise:
 
 Como a receita varia conforme a temperatura?
+
 Existe uma tendência clara ou há grande dispersão entre os registros?
+
 Há pontos que destoam do padrão observado?
+
 Outros fatores, como promoções e localização, podem explicar parte das variações?
+
 Que dados adicionais ajudariam a confirmar ou rejeitar essa hipótese?
 
 <img width="1051" height="657" alt="image" src="https://github.com/user-attachments/assets/e1ffe04e-7b7f-4bd5-929b-1e246426b034" />
