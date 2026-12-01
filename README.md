@@ -36,7 +36,7 @@ Pergunta 4: Qual foi a quantidade total de certificados expedidos?
 Pergunta 5: Qual município apresentou a menor quantidade de certificados expedidos?
 <img width="475" height="328" alt="image" src="https://github.com/user-attachments/assets/727c3c69-445e-477a-bc4e-9a6fb6c451a1" />
 
-##Análise de vendas de sorvete
+## Análise de vendas de sorvete
 
 A análise observa a relação entre a temperatura e a receita das vendas de sorvete. No gráfico, cada ponto representa um registro: a temperatura aparece no eixo horizontal e a receita, no eixo vertical. A linha de tendência indica uma relação positiva: em geral, temperaturas mais altas estão associadas a receitas maiores.
 
@@ -88,8 +88,38 @@ r
 
 A inclinação da reta foi de aproximadamente 1,63 ponto: em média, cada hora adicional de estudo aparece associada a um aumento de cerca de 1,63 ponto na nota, entre os alunos analisados.
 
+<img width="963" height="618" alt="image" src="https://github.com/user-attachments/assets/adf41f9e-df6e-4a5a-883a-d76b50755513" />
+
+
 <img width="972" height="621" alt="image" src="https://github.com/user-attachments/assets/bd2cfc4f-1b7f-4943-9c0f-a32fb57e586b" />
 
+## Perguntas para análise:
+
+Qual tendência pode ser observada entre as horas de estudo e a pontuação?
+
+Existem alunos cujos resultados se afastam da tendência geral?
+
+Que outros fatores podem influenciar o desempenho no exame?
+
+Como interpretar a correlação sem afirmar que ela comprova causalidade?
+
+A relação observada pode variar em outros grupos ou contextos?
+
+## GRÁFICO DE DISPERÇÃO COM LINHA DE TENDÊNCIA(REGRESSÃO LINEAR)
+
+
+<img width="821" height="433" alt="image" src="https://github.com/user-attachments/assets/9f309ad1-3463-419e-9219-747be1c87b7c" />
+
+Cruzando HORAS DE ESTUDO e PONTUAÇÃO NO EXAME para todos os 201 alunos
+
+#O que o gráfico mostra CORRELAÇÃO POSITIVA FORTE (r=0,77) Quanto maior o tempo de estudo, maior tende a ser a nota no exame. #Ganho Médio: A inclinação da reta (1,63) indica que cada 1 hora adicional de estudo está associada a um aumento médio de cerca de 1,63 ponto na nota final.
+
+##  Mapa de localização das bandeiras
+
+O projeto reúne mapas e imagens relacionadas à localização das bandeiras e ao Distrito Federal. A atividade demonstra o uso de recursos visuais na representação de diferentes elementos geográficos e simbólicos.
+
+
+<img width="1037" height="572" alt="image" src="https://github.com/user-attachments/assets/3d628f5a-dfc0-475e-8fb6-ef9b73fe0d4f" />
 
 ## Gráfico Dispersão Resultante- prova
 
