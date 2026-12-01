@@ -35,6 +35,7 @@ Pergunta 4: Qual foi a quantidade total de certificados expedidos?
 
 Pergunta 5: Qual município apresentou a menor quantidade de certificados expedidos?
 <img width="475" height="328" alt="image" src="https://github.com/user-attachments/assets/727c3c69-445e-477a-bc4e-9a6fb6c451a1" />
+
 ##Análise de vendas de sorvete
 
 A análise observa a relação entre a temperatura e a receita das vendas de sorvete. No gráfico, cada ponto representa um registro: a temperatura aparece no eixo horizontal e a receita, no eixo vertical. A linha de tendência indica uma relação positiva: em geral, temperaturas mais altas estão associadas a receitas maiores.
@@ -57,7 +58,41 @@ Que dados adicionais ajudariam a confirmar ou rejeitar essa hipótese?
 
 <img width="812" height="830" alt="image" src="https://github.com/user-attachments/assets/f7b6109f-0eac-48a8-b20a-58e3216439fe" />
 
+## Idade média de união
+
+Este projeto apresenta dados sobre a idade média de união de homens, mulheres e pessoas em relações homoafetivas. A visualização permite comparar os valores e observar possíveis diferenças entre os grupos.
+Perguntas para análise:
+
+Quais grupos apresentam maior ou menor idade média de união?
+
+Existem diferenças relevantes entre as categorias apresentadas?
+
+Como os dados podem ser interpretados sem reforçar estereótipos?
+
+Que fatores sociais ou históricos podem estar associados às diferenças observadas?
+
+Os dados disponíveis permitem identificar tendências ou apenas comparar grupos?
+
+<img width="1035" height="591" alt="image" src="https://github.com/user-attachments/assets/9ba55730-0449-4c51-9c01-a678e2394a30" />
+
+## Horas de estudo e notas dos alunos
+A análise relaciona o número de horas de estudo à pontuação obtida no exame por 201 alunos. O gráfico apresenta uma linha de tendência associada aos dados observados.
+
+O coeficiente de correlação obtido foi 
+r
+=
+0
+,
+77
+, indicando uma correlação positiva forte. Isso significa que, neste conjunto de dados, maiores tempos de estudo tendem a estar associados a notas mais altas.
+
+A inclinação da reta foi de aproximadamente 1,63 ponto: em média, cada hora adicional de estudo aparece associada a um aumento de cerca de 1,63 ponto na nota, entre os alunos analisados.
+
+<img width="972" height="621" alt="image" src="https://github.com/user-attachments/assets/bd2cfc4f-1b7f-4943-9c0f-a32fb57e586b" />
+
+
 ## Gráfico Dispersão Resultante- prova
+
 <img width="1192" height="661" alt="image" src="https://github.com/user-attachments/assets/bee0087c-2212-4e3e-bca1-ac00b9b1594f" />
 
 ## arquivo referentes à Nupcialidade - prova
